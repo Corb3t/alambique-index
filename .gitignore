@@ -8,3 +8,6 @@ __pycache__/
 
 # Wrangler local cache (account id/email — never commit)
 .wrangler/
+
+# Local tool output, never committed
+.nova/
